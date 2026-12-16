@@ -1,0 +1,45 @@
+# 配色の方針: 冷たい灰緑の紙 + 墨 + 藍。サイドバーは濃紺で「作業机」と「紙面」を分ける。
+[theme]
+font = "'Zen Kaku Gothic New':https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+headingFont = "'Shippori Mincho':https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&display=swap"
+headingFontSizes = ["2.25rem", "1.6rem", "1.25rem", "1.05rem", "1rem", "0.9rem"]
+headingFontWeights = [700, 700, 700, 500, 500, 500]
+baseRadius = "6px"
+paddingTop = "2rem"
+paddingBottom = "3rem"
+
+[theme.light]
+primaryColor = "#2C4A8C"
+linkColor = "#2C4A8C"
+backgroundColor = "#F5F6F2"
+secondaryBackgroundColor = "#E8EBE3"
+textColor = "#1C2230"
+borderColor = "#C9CFC1"
+
+[theme.light.sidebar]
+backgroundColor = "#1B2438"
+secondaryBackgroundColor = "#26314A"
+textColor = "#EEF1F6"
+codeTextColor = "#EEF1F6"
+codeBackgroundColor = "#26314A"
+borderColor = "#3A4663"
+primaryColor = "#8FA8F0"
+linkColor = "#A9BDF5"
+
+[theme.dark]
+primaryColor = "#4C6CC0"
+linkColor = "#9DB4F5"
+backgroundColor = "#141A28"
+secondaryBackgroundColor = "#1E2638"
+textColor = "#E6E9F0"
+borderColor = "#323D56"
+
+[theme.dark.sidebar]
+backgroundColor = "#0E1320"
+secondaryBackgroundColor = "#19213A"
+textColor = "#E6E9F0"
+codeTextColor = "#E6E9F0"
+codeBackgroundColor = "#19213A"
+borderColor = "#2A3552"
+primaryColor = "#8FA8F0"
+linkColor = "#A9BDF5"
